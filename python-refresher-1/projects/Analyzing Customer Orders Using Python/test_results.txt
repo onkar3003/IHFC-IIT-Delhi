@@ -1,0 +1,54 @@
+test_summary_has_all_expected_keys (test_order_analysis.TestBuildSummary.test_summary_has_all_expected_keys) ... ok
+test_summary_on_empty_dataset (test_order_analysis.TestBuildSummary.test_summary_on_empty_dataset) ... ok
+test_summary_rejects_invalid_orders (test_order_analysis.TestBuildSummary.test_summary_rejects_invalid_orders) ... ok
+test_summary_respects_custom_thresholds (test_order_analysis.TestBuildSummary.test_summary_respects_custom_thresholds) ... ok
+test_summary_single_order (test_order_analysis.TestBuildSummary.test_summary_single_order) ... ok
+test_load_orders_from_csv (test_order_analysis.TestFileLoaders.test_load_orders_from_csv) ... ok
+test_load_orders_from_csv_missing_columns_raises (test_order_analysis.TestFileLoaders.test_load_orders_from_csv_missing_columns_raises) ... ok
+test_load_orders_from_json_array_form (test_order_analysis.TestFileLoaders.test_load_orders_from_json_array_form) ... ok
+test_load_orders_from_json_object_form (test_order_analysis.TestFileLoaders.test_load_orders_from_json_object_form) ... ok
+test_alternate_dataset (test_order_analysis.TestScalesToADifferentDataset.test_alternate_dataset) ... ok
+test_customer_list_empty_input (test_order_analysis.TestTask1Storage.test_customer_list_empty_input) ... ok
+test_customer_list_unique_and_ordered (test_order_analysis.TestTask1Storage.test_customer_list_unique_and_ordered) ... ok
+test_customer_orders_map (test_order_analysis.TestTask1Storage.test_customer_orders_map) ... ok
+test_customer_orders_map_missing_customer_returns_keyerror_semantics (test_order_analysis.TestTask1Storage.test_customer_orders_map_missing_customer_returns_keyerror_semantics) ... ok
+test_last_occurrence_wins_for_duplicate_product_names (test_order_analysis.TestTask2Categories.test_last_occurrence_wins_for_duplicate_product_names) ... ok
+test_product_category_map (test_order_analysis.TestTask2Categories.test_product_category_map) ... ok
+test_unique_categories (test_order_analysis.TestTask2Categories.test_unique_categories) ... ok
+test_unique_categories_empty (test_order_analysis.TestTask2Categories.test_unique_categories_empty) ... ok
+test_classify_all_customers_matches_expected_tiers (test_order_analysis.TestTask3SpendingClassification.test_classify_all_customers_matches_expected_tiers) ... ok
+test_classify_custom_thresholds (test_order_analysis.TestTask3SpendingClassification.test_classify_custom_thresholds) ... ok
+test_classify_high_value (test_order_analysis.TestTask3SpendingClassification.test_classify_high_value) ... ok
+test_classify_low_value (test_order_analysis.TestTask3SpendingClassification.test_classify_low_value) ... ok
+test_classify_moderate_boundaries_inclusive (test_order_analysis.TestTask3SpendingClassification.test_classify_moderate_boundaries_inclusive) ... ok
+test_spending_totals (test_order_analysis.TestTask3SpendingClassification.test_spending_totals) ... ok
+test_category_revenue (test_order_analysis.TestTask4Insights.test_category_revenue) ... ok
+test_customers_by_category (test_order_analysis.TestTask4Insights.test_customers_by_category) ... ok
+test_customers_by_category_no_matches (test_order_analysis.TestTask4Insights.test_customers_by_category_no_matches) ... ok
+test_top_n_customers (test_order_analysis.TestTask4Insights.test_top_n_customers) ... ok
+test_top_n_larger_than_population (test_order_analysis.TestTask4Insights.test_top_n_larger_than_population) ... ok
+test_top_n_negative_raises (test_order_analysis.TestTask4Insights.test_top_n_negative_raises) ... ok
+test_top_n_ties_broken_alphabetically (test_order_analysis.TestTask4Insights.test_top_n_ties_broken_alphabetically) ... ok
+test_top_n_zero_returns_empty (test_order_analysis.TestTask4Insights.test_top_n_zero_returns_empty) ... ok
+test_unique_products_count (test_order_analysis.TestTask4Insights.test_unique_products_count) ... ok
+test_customer_categories (test_order_analysis.TestTask5SetOperations.test_customer_categories) ... ok
+test_customers_in_both_categories (test_order_analysis.TestTask5SetOperations.test_customers_in_both_categories) ... ok
+test_customers_in_both_categories_no_overlap (test_order_analysis.TestTask5SetOperations.test_customers_in_both_categories_no_overlap) ... ok
+test_customers_in_both_categories_unknown_category (test_order_analysis.TestTask5SetOperations.test_customers_in_both_categories_unknown_category) ... ok
+test_multi_category_customers (test_order_analysis.TestTask5SetOperations.test_multi_category_customers) ... ok
+test_single_category_customers_excluded (test_order_analysis.TestTask5SetOperations.test_single_category_customers_excluded) ... ok
+test_coerces_string_price_to_float (test_order_analysis.TestValidation.test_coerces_string_price_to_float) ... ok
+test_empty_customer_raises (test_order_analysis.TestValidation.test_empty_customer_raises) ... ok
+test_empty_order_list_is_valid (test_order_analysis.TestValidation.test_empty_order_list_is_valid) ... ok
+test_negative_price_raises (test_order_analysis.TestValidation.test_negative_price_raises) ... ok
+test_non_numeric_price_raises (test_order_analysis.TestValidation.test_non_numeric_price_raises) ... ok
+test_strips_whitespace (test_order_analysis.TestValidation.test_strips_whitespace) ... ok
+test_valid_orders_pass_through (test_order_analysis.TestValidation.test_valid_orders_pass_through) ... ok
+test_whitespace_only_customer_raises (test_order_analysis.TestValidation.test_whitespace_only_customer_raises) ... ok
+test_wrong_field_count_raises (test_order_analysis.TestValidation.test_wrong_field_count_raises) ... ok
+test_zero_price_is_allowed (test_order_analysis.TestValidation.test_zero_price_is_allowed) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.003s
+
+OK
