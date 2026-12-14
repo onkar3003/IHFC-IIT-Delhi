@@ -1,0 +1,9 @@
+# Files over GitHub's 100 MB limit (kept locally only)
+deep-learning/Incremental_Capstone.zip
+deep-learning/Incremental_Capstone/Capstone Session 10/Face_mask_detection.zip
+deep-learning/Incremental_Capstone/Capstone Session 12/Dental-Panaromic-Autoencoder.npz
+deep-learning/project/home-loan-data-analysis/datasets/loan_data.csv
+deep-learning/Datasets/Lesson_03_Artificial_Neural_Network/3.04_Perceptron_Based_Classification_Model/mnist_train.csv
+
+# Extracted face-mask images (7,553 files, ~185 MB)
+deep-learning/Incremental_Capstone/Capstone Session 10/Face_mask_detection/
